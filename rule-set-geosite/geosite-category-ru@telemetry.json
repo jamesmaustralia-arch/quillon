@@ -2,6 +2,11 @@
     "rules": [
         {
             "domain": [
+                "error-tracking.megamarket.tech",
+                "metrics.21-school.ru",
+                "sentry.sberauto.com",
+                "tracing-http.megamarket.tech",
+                "clickstream.sberbank.ru",
                 "appmetrica.yandex.com",
                 "appmetrica.yandex.net",
                 "appmetrica.yandex.ru",
@@ -20,17 +25,7 @@
                 "mc.yandex.com",
                 "mc.yandex.net",
                 "mc.yango.com",
-                "stats.avito.ru",
-                "sentry.ozon.ru",
-                "analytics-stage.wildberries.ru",
-                "analytics.wildberries.ru",
-                "marketplace-sentry.wb.ru",
-                "sentry.wb.ru",
-                "web-analytics.wildberries.ru",
-                "sentry.mindbox.ru",
-                "sentry.popmechanic.ru",
-                "metrika.kontur.ru",
-                "sentry.kontur.host",
+                "sentry.iptv.rt.ru",
                 "apptracer.ru",
                 "metrics.viqeo.tv",
                 "sentry-ng.g.smailru.net",
@@ -45,15 +40,21 @@
                 "stats.telega.info",
                 "log.dzen.ru",
                 "stats.vk-portal.net",
-                "error-tracking.megamarket.tech",
-                "metrics.21-school.ru",
-                "sentry.sberauto.com",
-                "tracing-http.megamarket.tech",
-                "clickstream.sberbank.ru",
-                "sentry.iptv.rt.ru",
-                "sentry.x5.ru"
+                "sentry.ozon.ru",
+                "analytics-stage.wildberries.ru",
+                "analytics.wildberries.ru",
+                "marketplace-sentry.wb.ru",
+                "sentry.wb.ru",
+                "web-analytics.wildberries.ru",
+                "stats.avito.ru",
+                "sentry.mindbox.ru",
+                "sentry.popmechanic.ru",
+                "sentry.x5.ru",
+                "metrika.kontur.ru",
+                "sentry.kontur.host"
             ],
             "domain_suffix": [
+                ".clickstream.sberbank.ru",
                 ".appmetrica.yandex.com",
                 ".appmetrica.yandex.net",
                 ".appmetrica.yandex.ru",
@@ -69,8 +70,7 @@
                 ".yandexmetrica.com",
                 ".apptracer.ru",
                 ".metrics.viqeo.tv",
-                ".log.dzen.ru",
-                ".clickstream.sberbank.ru"
+                ".log.dzen.ru"
             ]
         }
     ]

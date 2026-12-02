@@ -2,7 +2,7 @@
     "rules": [
         {
             "domain": [
-                "bluearchive-cn.com",
+                "gog.qtlglb.com",
                 "csgo.com.cn",
                 "csgo.wmsj.cn",
                 "dota2.com.cn",
@@ -33,13 +33,12 @@
                 "mariokart.com.cn",
                 "supermariobros.com.cn",
                 "xboxlive.cn",
-                "gog.qtlglb.com",
                 "leagueoflegends.cn",
                 "lpl.com.cn",
+                "bluearchive-cn.com",
                 "yostar.cn"
             ],
             "domain_suffix": [
-                ".bluearchive-cn.com",
                 ".csgo.com.cn",
                 ".csgo.wmsj.cn",
                 ".dota2.com.cn",
@@ -69,6 +68,7 @@
                 ".xboxlive.cn",
                 ".leagueoflegends.cn",
                 ".lpl.com.cn",
+                ".bluearchive-cn.com",
                 ".yostar.cn"
             ],
             "domain_regex": [
