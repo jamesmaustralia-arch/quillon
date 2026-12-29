@@ -1,0 +1,8 @@
+{
+    "rules": [
+        {
+            "domain": "yadro.ru",
+            "domain_suffix": ".yadro.ru"
+        }
+    ]
+}
