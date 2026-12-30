@@ -2,6 +2,9 @@
     "rules": [
         {
             "domain": [
+                "ads-api.tiktok.com",
+                "ads-sg.tiktok.com",
+                "ads.tiktok.com",
                 "alibabacloud.co.in",
                 "alibabacloud.com.au",
                 "alibabacloud.com.hk",
@@ -11,6 +14,7 @@
                 "alibabacloud.com",
                 "alibabacloudsso.com",
                 "alicloud.com",
+                "analytics-sg.tiktok.com",
                 "analytics.tiktok.com",
                 "bytedapm.com",
                 "cici.com",
@@ -71,6 +75,9 @@
                 "roovza.skadsdk.appsflyersdk.com"
             ],
             "domain_suffix": [
+                ".ads-api.tiktok.com",
+                ".ads-sg.tiktok.com",
+                ".ads.tiktok.com",
                 ".alibabacloud.co.in",
                 ".alibabacloud.com.au",
                 ".alibabacloud.com.hk",
@@ -80,6 +87,7 @@
                 ".alibabacloud.com",
                 ".alibabacloudsso.com",
                 ".alicloud.com",
+                ".analytics-sg.tiktok.com",
                 ".analytics.tiktok.com",
                 ".bytedapm.com",
                 ".cici.com",
